@@ -1,0 +1,33 @@
+# Environment / secrets
+.env
+.env.*
+!.env.example
+*.pem
+service-account*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+.mypy_cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Generated results and analysis outputs
+sentences_gen_results/
+quantitative_compare/results/
+cache_compare/run_*/
+*.log
+
+# Data — real datasets stay out; the synthetic sample ships with the repo
+*.csv
+!sample_data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
